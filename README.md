@@ -3,6 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shuvakarmakar97/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.researchgate.net/profile/Shuva-Karmakar"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
   <img src="https://img.shields.io/badge/Frankfurt%20am%20Main-Germany-1f2937?style=for-the-badge" alt="Location"/>
   <img src="https://img.shields.io/badge/Open%20to-Werkstudent%20roles-16a34a?style=for-the-badge" alt="Open to Werkstudent roles"/>
 </p>
@@ -13,7 +14,7 @@
 
 - 🎓 Studying **M.Eng. Information Technology** at Frankfurt University of Applied Sciences
 - 💻 Previously **Frontend Developer** at Techaura Digital, building responsive React applications
-- 📄 Co-author of an **IEEE paper** (ICETECC 2025) on credit card fraud detection with Random Forest + SMOTE
+- 📄 Co-author of **3 IEEE conference papers** on machine learning, load forecasting and FPGA design
 - ☁️ Currently working on cloud, AI and networking projects at university
 - 🇩🇪 Learning German
 - 🔍 Open to **Werkstudent** and **internship** roles in software development, cloud or AI
@@ -59,9 +60,13 @@
 
 ### Research
 
-**Integrating Machine Learning and SMOTE Framework: An Effective Credit Card Fraud Detection System**
-<br/>
-ICETECC 2025, IEEE · 93% accuracy, AUC 0.99
+Co-author of 3 IEEE conference papers ([ResearchGate](https://www.researchgate.net/profile/Shuva-Karmakar)):
+
+| Paper | Conference |
+|---|---|
+| [A VHDL Approach to Map the Switches for LED on Xilinx Spartan-6 FPGA](https://ieeexplore.ieee.org/document/11381773) | IEEE COMPAS 2025 |
+| [A Novel Hybrid Approach for Load Forecasting: Multi-Head Attention Integrated LCG Model with Statistical Outlier Management](https://ieeexplore.ieee.org/document/11172259) | IEEE QPAIN 2025 |
+| [Integrating Machine Learning and SMOTE Framework: An Effective Credit Card Fraud Detection System](https://ieeexplore.ieee.org/document/11070257) | ICETECC 2025 (IEEE) · 93% accuracy, AUC 0.99 |
 
 ---
 
